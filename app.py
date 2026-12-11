@@ -130,7 +130,7 @@ st.markdown("""
 /* Chat messages */
 .stChatMessage {
     background-color: white;
-    border-radius: 12px;
+    border-radius: 11px;
     padding: 12px;
 }
 
@@ -343,7 +343,7 @@ elif page == "Irrigation Assistant":
 
         with st.chat_message("assistant"):
 
-            with st.spinner("Understanding your message..."):
+            with st.spinner("Processing your message..."):
 
                 response = process_farmer_message(
                     user_input,
