@@ -130,7 +130,7 @@ st.markdown("""
 /* Chat messages */
 .stChatMessage {
     background-color: white;
-    border-radius: 11px;
+    border-radius: 12px;
     padding: 12px;
 }
 
